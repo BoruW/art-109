@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        /* Set display to none for image*/
+        #image {
+            display: none;
+            max-width: 100%;
+            max-height: 70vh;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>HAPPY Thanksgiving Yall</h1>
+        <h3>Click the button to cycle through the images</h3>
+        <img id="image" src="image/image1.jpg" alt="Image 1 of 3" />
+    </div>
+    <button type="button" onclick="show()" id="btnID">
+        Show Image
+    </button>
+
+    <script>
+        const images = ["image/image1.jpg", "image/image2.jpg", "image/image3.jpg"];
+        let nextIndex = 0;
+
+        function show() {
+            const image = document.getElementById("image");
+            image.src = images[nextIndex];
+            image.alt = "Image " + (nextIndex + 1) + " of " + images.length;
+            image.style.display = "block";
+            document.getElementById("btnID").textContent = "Next Image";
+            nextIndex = (nextIndex + 1) % images.length;
+        }
+    </script>
+</body>
+
+</html>
