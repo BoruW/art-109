@@ -1,0 +1,2 @@
+p5.js 1.11.3 is distributed under the GNU Lesser General Public License version 2.1.
+Source and license: https://github.com/processing/p5.js/tree/v1.11.3

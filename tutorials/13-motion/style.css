@@ -1,0 +1,9 @@
+body { background: #fff6d4; color: #461631; }
+main { max-width: 880px; margin: 24px auto; }
+h1 { margin-bottom: 0; }
+h2 { font-size: 20px; text-decoration: underline; }
+section { display: flex; flex-wrap: wrap; gap: 20px; }
+section div { flex: 1 1 220px; }
+video, img { display: block; width: 100%; aspect-ratio: 4 / 5; background: #222; object-fit: cover; }
+#camera { transform: scaleX(-1); }
+hr { border: 1px solid maroon; }

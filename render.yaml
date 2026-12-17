@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: boruw-shared-ink
+    runtime: node
+    plan: free
+    rootDir: tutorials/15-shared-ink
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /

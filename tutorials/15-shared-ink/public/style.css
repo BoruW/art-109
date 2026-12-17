@@ -1,0 +1,8 @@
+body { background: #d9eddf; font: 16px Arial, sans-serif; }
+main { max-width: 800px; margin: auto; }
+h1 { font-size: 25px; color: darkgreen; }
+fieldset { margin: 0 0 12px; min-width: 0; }
+label { display: inline-block; margin-right: 12px; }
+input, button { vertical-align: middle; margin: 4px; }
+canvas { display: block; width: 100%; box-sizing: border-box; background: white; border: 1px solid black; cursor: crosshair; touch-action: none; }
+#status { font-family: monospace; }

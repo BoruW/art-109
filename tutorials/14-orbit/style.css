@@ -1,0 +1,6 @@
+body { background: lavender; color: midnightblue; text-align: center; }
+main { max-width: 720px; margin: 30px auto; }
+h1 { font-family: "Courier New", monospace; }
+canvas { box-sizing: border-box; width: 100%; border: 5px ridge silver; touch-action: none; }
+button, input { margin: 4px; vertical-align: middle; }
+address { font-size: 14px; }

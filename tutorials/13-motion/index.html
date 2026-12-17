@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GIFs, video and webcam - Boru Wang</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <main>
+        <h1>Moving pictures</h1>
+        <p>Boru Wang, ART 109, Tutorial 13</p>
+        <hr>
+        <section>
+            <div>
+                <h2>1. GIF</h2>
+                <img src="tide.gif" alt="Pink lines moving like waves">
+                <p>This one repeats on its own.</p>
+            </div>
+            <div>
+                <h2>2. MP4</h2>
+                <video id="film" src="drift.mp4" controls muted loop playsinline></video>
+                <p>Hover over the waves or press play.</p>
+            </div>
+            <div>
+                <h2>3. Webcam</h2>
+                <video id="camera" muted playsinline aria-label="Webcam mirror"></video>
+                <p><button id="toggle">Start camera</button> <span id="msg" role="status">Camera off</span></p>
+            </div>
+        </section>
+        <hr>
+    </main>
+    <script src="sketch.js"></script>
+</body>
+</html>

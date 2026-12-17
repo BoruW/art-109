@@ -1,0 +1,5 @@
+body { background: #ffe3d2; }
+main { max-width: 640px; margin: 20px auto; }
+h1 { color: #8b270f; font-size: 28px; border-bottom: 2px solid; }
+#stage { border: 3px double brown; }
+canvas { display: block; }

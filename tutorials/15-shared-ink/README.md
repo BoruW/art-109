@@ -1,0 +1,1 @@
+Run npm ci and npm start. Open http://localhost:3000 in two tabs. On Render choose a Node web service with root directory tutorials/15-shared-ink, build command npm ci and start command npm start. Copy the assigned HTTPS URL into the submission PDF.

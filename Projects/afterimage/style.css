@@ -1,0 +1,7 @@
+body { background: black; color: white; font: 14px monospace; margin: 16px; overflow: hidden; }
+h1 { font-size: 22px; font-weight: normal; }
+main { pointer-events: none; }
+#field { position: fixed; inset: 0; z-index: -1; pointer-events: auto; }
+canvas { display: block; touch-action: none; }
+#controls { position: fixed; bottom: 18px; left: 16px; right: 16px; pointer-events: auto; }
+#msg { background: black; }
